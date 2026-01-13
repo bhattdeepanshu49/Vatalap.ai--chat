@@ -34,7 +34,7 @@ async function generate(text) {
 }
 
 async function callServer(text) {
-    const response = await fetch('http://localhost:5050/chat', {
+    const response = await fetch('https://vatalap-ai-backend.vercel.app/api', {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json',
