@@ -1,4 +1,5 @@
 console.log("welcome to vartalap");
+const API_URL = "https://vatalap-ai-backend.vercel.app";
 
 const input = document.querySelector('#input');
 const chatContainer = document.querySelector('#chatContainer');
@@ -34,7 +35,7 @@ async function generate(text) {
 }
 
 async function callServer(text) {
-    const response = await fetch('https://vatalap-ai-backend.vercel.app/api', {
+    const response = await fetch(`${API_URL}/chat`, {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json',
